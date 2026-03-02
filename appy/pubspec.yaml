@@ -16,6 +16,7 @@ dependencies:
   # ✅ runtime packages (used by the app when running)
   http: ^1.2.2
   flutter_secure_storage: ^9.2.2
+  provider: ^6.1.0
 
 dev_dependencies:
   flutter_test:
