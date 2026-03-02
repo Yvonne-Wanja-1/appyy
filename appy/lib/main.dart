@@ -147,7 +147,7 @@ class _MyHomePageState extends State<MyHomePage> {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Icon(
-              Icons.note_outline,
+              Icons.notes,
               size: 64,
               color: Theme.of(context).colorScheme.primary,
             ),

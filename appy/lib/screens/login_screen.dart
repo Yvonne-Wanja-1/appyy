@@ -70,7 +70,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 child: Column(
                   children: [
                     Icon(
-                      Icons.note_outline,
+                      Icons.notes,
                       size: 64,
                       color: Theme.of(context).colorScheme.primary,
                     ),
